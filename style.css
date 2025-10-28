@@ -1,0 +1,24 @@
+
+.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+h1 {
+    font-size: 4em;
+}
+
+/* a class to set blue elements*/
+.is-blue {
+    color:aquamarine;
+}
+
+#container {
+    display: flex;
+    flex-direction: row;
+
+    gap: 2em
+}
+
